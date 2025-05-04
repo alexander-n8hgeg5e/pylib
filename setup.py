@@ -187,9 +187,10 @@ setup(
     # For example, the following would provide a command called `sample` which
     # executes the function `main` from this package when invoked:
    entry_points={  # Optional
-     'console_scripts': [
-     'get_sunrise=get_sunrise',
-     'get_sunset=get_sunset',
-        ],
+    # 'console_scripts': [
+    #     'get_sunrise=get_sunrise',
+    #     'get_sunset=get_sunset',
+    #    ],
     },
 )
+
