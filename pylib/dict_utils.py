@@ -172,7 +172,7 @@ def flatten_nested_dict_values_v2(d):
 from re import search,match
 def format_v2( d, dict_format ):
     spans=[]
-    search_for = '(["].*["]\s*[:]\s*["].*["]|(["].*["]|[\'].*[\']))\s*[:]\s*["][^{]*[{].*[}][^}]*["]'
+    search_for = r'''(["].*["]\s*[:]\s*["].*["]|(["].*["]|['].*[']))\s*[:]\s*["][^{]*[{].*[}][^}]*["]'''
     m = search(search_for, dict_format)
     start=0
     while m:

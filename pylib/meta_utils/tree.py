@@ -1,5 +1,5 @@
 def treewalk(node):
-    """
+    r"""
     Walks a tree.
                \/  \/ \ \ \/  
      tree ->    \__ \ /  \/ 

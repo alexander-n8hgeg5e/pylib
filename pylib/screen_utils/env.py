@@ -96,7 +96,7 @@ def parse_screen_layout_env_var_v2():
 
 def parse_screen_layout_env_var_v3():
     v=environ['screen_layout_v2']
-    v,n=subn("\s","",v) # 
+    v,n=subn(r"\s","",v)
     if n>0:
         from warning import warn
         warn("\"screen_layout_v2\" env var contains invalid characters. Removed these charactes")
